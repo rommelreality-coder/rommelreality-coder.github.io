@@ -12,7 +12,8 @@ I support [_Federico Ardila's axioms_](https://fardila.com/) :
 4. Every student deserves to be treated with dignity and respect
 
 # Events
-- Invited speaker, [**The 10th Young Scholar Symposium of the East Asia Section of IPIA**](https://ncts.ntu.edu.tw/events_2_detail.php?nid=550), 24-25 April 2026, National Taiwan University, Taipei, Taiwan
+- Invited  speaker, [**Winter Workshop on Inverse Problems: Theory, Algorithms and Applications**]([https://ncts.ntu.edu.tw/events_2_detail.php?nid=550](https://ins.sjtu.edu.cn/conferences/2882)), 17-21 December 2026, Shanghai Jiao Tong University, Shanghai, China
+-  ~~Invited speaker, [**The 10th Young Scholar Symposium of the East Asia Section of IPIA**](https://ncts.ntu.edu.tw/events_2_detail.php?nid=550), 24-25 April 2026, National Taiwan University, Taipei, Taiwan~~
 - ~~Co-organizer and Lecturer, [SEAMS School on Inverse Problems and Optimal Control](https://seamsschool2025baguio.github.io/seamsschool2025baguio/), 3-12 December 2025, University of the Phiilippines Baguio~~
 -  ~~Lecturer, SEAMS School 2023 on Scientific Computing for Differential Equations and Applications, 22 November 2023 to 1 December 2023 at the Institute of Mathematics, University of the Philippines Diliman, Quezon City, Philippines.~~
 
@@ -29,7 +30,8 @@ During the ANU 3MT competition back in 2018.
 <iframe width="560" height="315" src="https://www.youtube.com/embed/uvQV4se7oaM?si=mLrW-HYwfYvikLVS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 # Publications
-- _Hanke-Raus rule for Landweber iteration in Banach spaces_. 2024. Numerische Mathematik , Vol. 156, No. 1. p. 345-373. [DOI](https://doi.org/10.1007/s00211-023-01389-1)
+- A Batched Discrepancy Principle for Stochastic Landweber-Kaczmarz Iteration and its Application to EIT. preprint. (with [Simon Schwab](https://www.mathematik.uni-wuerzburg.de/en/inverseproblems/team/schwab-simon/)  and [Frank Werner](https://www.mathematik.uni-wuerzburg.de/en/inverseproblems/team/werner-frank/)) [DOI](https://arxiv.org/abs/2611.24333)_
+- Hanke-Raus rule for Landweber iteration in Banach spaces_. 2024. Numerische Mathematik , Vol. 156, No. 1. p. 345-373. [DOI](https://doi.org/10.1007/s00211-023-01389-1)
 - _A revisit on Landweber iteration 2020. Inverse Problems_, Vol. 36, No. 7. IOP Publishing. p. 075011. (with Qinian Jin). [DOI](https://dx.doi.org/10.1088/1361-6420/ab8bc4)
 - _Heuristic discrepancy principle for variational regularization of inverse problems_. 2020.  Inverse Problems , Vol. 36, No. 7, IOP Publishing, p. 075013. (with Huan Liu, Xiliang Lu, and Qinian Jin) [DOI](https://dx.doi.org/10.1088/1361-6420/ab844a)
 
