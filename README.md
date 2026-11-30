@@ -50,4 +50,9 @@ During the ANU 3MT competition back in 2018.
 
 # Potential thesis students
 
-I am intersted on working with thesis students interested on inverse problems and its particular applications.
+I am interested on working with thesis students interested on inverse problems and its particular application. As a start, consider a forward model that describes the relationship between parameters and observed/desired data. Using that model, how do we reconstruct the parameters that could have caused a certain set of observations? Those are inverse problems and they appear across sciences. Here are potential directions:
+
+1. Computational: focus on regularization methods for solving inverse problems and its convergence under different assumptions, and then illustrate it using example/s of inverse problem/s. Particular focus should be given on fine-tuning the regularization parameter.
+2. Model-based: focus on a particular inverse problem and how to solve it using any method
+
+I highly suggest to go over some of my papers listed above.
