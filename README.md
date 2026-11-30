@@ -50,9 +50,11 @@ During the ANU 3MT competition back in 2018.
 
 # Potential thesis students
 
-I am interested on working with thesis students interested on inverse problems and its particular application. As a start, consider a forward model that describes the relationship between parameters and observed/desired data. Using that model, how do we reconstruct the parameters that could have caused a certain set of observations? Those are inverse problems and they appear across sciences. Here are potential directions:
+I am interested on working with thesis students interested on both *theory and numerics* of *inverse problems* and its applications. As a start, consider a forward model that describes the relationship between parameters and observed/desired data. Using that model, how do we reconstruct the parameters that could have caused a certain set of observations? Those are inverse problems and they appear across sciences. Here are potential directions:
 
-1. Computational: focus on regularization methods for solving inverse problems and its convergence under different assumptions, and then illustrate it using example/s of inverse problem/s. Particular focus should be given on fine-tuning the regularization parameter.
-2. Model-based: focus on a particular inverse problem and how to solve it using any method
+1. **Regularization methods**: focus on regularization methods for solving inverse problems and its convergence under different assumptions, and then illustrate it using example/s of inverse problem/s. Particular focus should be given on fine-tuning the regularization parameter.
+2. **Applied inverse problems**: focus on a particular inverse problem and how to solve it using any method. Applications range, but not limited to, medical imaging, hydrology, mathematical biology, agriculture, etc. This is something I believe people from outside mathematics (e.g. data science) can be get involved easily. *Assimilating real data with inverse problems* is an important field that is wonderful to explore. For more info please check this nice [article](https://www.sciencedirect.com/science/article/pii/S0168169924000152).
 
-I highly suggest to go over some of my papers listed above.
+Here is a nice reference with MATLAB codes from [Samuli Siltanen's webpage](https://siltanen-research.net/open-software/).
+A good reference to start with is the book [Discrete Inverse Problems: Insight and Algorithms](https://people.compute.dtu.dk/pcha/DIPbook.html) by Per Christian Hansen (2010). Codes available!
+Of course if you need more information please let me know!
